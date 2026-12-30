@@ -1,0 +1,25 @@
+{
+ "reaction": "rxn4_ring6_open_33",
+ "check": {
+  "middle": {
+   "file": "rxn4_reactant",
+   "E_Ha": -4233.369250761809
+  },
+  "s5": {
+   "file": "rxn4_reactant",
+   "E_Ha": -4233.369250761809
+  },
+  "back": {
+   "file": "rxn4_reactant",
+   "E_Ha": -4233.369250761809
+  },
+  "middle_b3lyp": {
+   "file": "rxn4_reactant_b3lyp",
+   "E_Ha": -4233.676307345419
+  }
+ },
+ "separated": {
+  "silanol": "O Si C C C H H H H H H H H H H",
+  "ring6": "Si Cl C Si Cl Cl C Si Cl Cl C Cl H H H H H H"
+ }
+}
